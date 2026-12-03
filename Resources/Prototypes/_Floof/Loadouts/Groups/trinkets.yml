@@ -12,7 +12,7 @@
   - DoubleEmergencyOxygenTankFilled
   - DoubleEmergencyNitrogenTankFilled
   - DoubleEmergencyWaterVaporTankFilled
-  - MedkitFilled
+  - Gauze
   - LunchboxGenericFilledRandom
   - CrayonBrush
   - CrayonMagic
@@ -35,11 +35,13 @@
   - WristwatchGold
   - Clicker
   - LoadoutNapsack
+  - LoadoutNapsackDuffel
   - CarpChewToy
   - PaperPlane
   - PaperOrigamiSwan
   - LeashBasic # Note for raykir: this is NOT a sex toy. Even though it can be used as one. Neither is the signaller.
   - RemoteSignaller
+  - RemoteSignallerCollarLink
   - MedicalLicense
   - Doctorate
   - FlippableCoinNT
@@ -48,6 +50,87 @@
   - FlippableCoinPlasma
   - CombBrush
   - HairBrush
+  - ClothingMaskMuzzle
+  - ClothingMaskMuzzleBasket
+  - UtilityKnife
+  - ClothingNeckRingOnChain
+  - CartridgeAntiMaterielInactive
+  - BaseCartridgePistolInactive
+  - CartridgeAntiMaterielSpent
+  - BaseCartridgePistolSpent
+  - DrinkFlaskOld
+  - DrinkShinyFlask
+  - DrinkMREFlask
+  - DrinkFlaskBar
+  - DrinkLithiumFlask
+  - DrinkVacuumFlask
+  - PairedChopsticks
+  - Fork
+  - ForkPlastic
+  - Spoon
+  - SpoonPlastic
+  - KnifePlastic
+  - BarSpoon
+  - DrinkMikeBottle
+  - PlushieArachne
+  - PlushieArachind
+  - PlushieAvali
+  - PlushieChitinid
+  - PlushieDiona
+  - PlushieFelinid
+  - PlushieFeroxi
+  - PlushieFluffyVulpkanin
+  - PlushieHarpy
+  - PlushieHuman
+  - PlushieIpc
+  - PlushieKitsune
+  - PlushieMoth
+  - PlushieOni
+  - PlushieRodentia
+  - PlushieShadekin
+  - PlushieShadekinAlt
+  - PlushieSillyResomi
+  - PlushieSlime
+  - PlushieThaven
+  - PlushieVox
+  - AvaliFeather
+  - ClothingShoesSkates
+  - BikeHornImplanter
+  - SadTromboneImplanter
+  - NewtonCradle
+  - Basketball
+  - ToyRubberDuck
+  - MysteryFigureBox
+  - PonderingOrb
+  - DiceBag
+  - ClothingMaskBubblePipe
+  - PaperStickyNoteStackFilled
+  - PaperStickyNoteStackFilledPink
+  - PaperStickyNoteStackFilledGreen
+  - PaperStickyNoteStackFilledBlue
+  - PerfumeApple
+  - PerfumeBlackTea
+  - PerfumeBlueberry
+  - PerfumeCinnamon
+  - PerfumeFlowers
+  - PerfumeHoney
+  - PerfumeLemonZest
+  - PerfumePine
+  - PerfumeCologneFancy
+  - PerfumeCologneCheap
+  - PerfumeCologneCedarwood
+  - PerfumeCologneLeather
+  - PerfumeCologneGrass
+  - LipStickMakeupCloth
+  - LipStickRed
+  - LipStickBlue
+  - LipStickGreen
+  - LipStickYellow
+  - LipStickOrange
+  - LipStickPurple
+  - LipStickPink
+  - LipStickLightBlue
+  - LipStickBlack
 
 - type: loadoutGroup
   id: SexToys
@@ -78,4 +161,8 @@
   - WhipPink
   - WhipTealCrotch
   - WhipTeal
+  - CondomPackTeal
+  - CondomPackPink
   - HoloprojectorNSFW # Den
+  - FuzzyHandcuffs
+  - PlayHandcuffs

@@ -15,29 +15,50 @@
   standsout: true
   physicalDesc: reagent-physical-desc-ferrous
   metabolisms:
-    Drink:
+    Digestion:
+      metabolites:
+        #UncookedAnimalProteins: 0.2 # Euphoria - Getting UncookedAnimalProteins from blood must be conditional
       effects:
-      - !type:SatiateThirst
-        factor: 1.0
+      # - !type:SatiateThirst # Euphoria - Don't want anyone to be a better blood-drinker than anyone else unless they're a vampire.
+      #   factor: 0.1
+      #   conditions:
+      #   - !type:MetabolizerTypeCondition
+      #     type: [ Human ]
+      #     inverted: true
+      # -------------------------------- BEGIN Euphoria Changes
+      - !type:AdjustReagent
         conditions:
-          - !type:MetabolizerTypeCondition
-            type: [ Human ]
-            inverted: true
-    Food:
-      effects:
-        - !type:AdjustReagent
-          reagent: UncookedAnimalProteins
-          amount: 0.1
-    Medicine:
-      effects:
-      - !type:HealthChange
+        - !type:MetabolizerTypeCondition
+          type: [ Vampiric ]
+          inverted: true
+        reagent: UncookedAnimalProteins # Blood still needs to turn into UncookedAnimalProteins but only if it's not being metabolized by a vampire stomach.
+        amount: 0.2
+      - !type:AdjustReagent
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [ Vampiric ]
+        reagent: Water
+        amount: 0.5
+      - !type:AdjustReagent
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [ Vampiric ]
+        reagent: Nutriment
+        amount: 0.5
+        # -------------------------------- END Euphoria changes
+      - !type:EvenHealthChange
         conditions:
         - !type:MetabolizerTypeCondition
           type: [ Bloodsucker ]
         damage:
-          groups:
-            Brute: -3
-            Burn: -1.25
+          Brute: -3
+          Burn: -1.25
+    Bloodstream: # Don't inject someone else's blood into yourself! Your own blood won't actually metabolise.
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: 0.2
   plantMetabolism:
     - !type:PlantAdjustWater
       amount: 0.5
@@ -71,7 +92,7 @@
   tileReactions:
     - !type:SpillTileReaction
   metabolisms:
-    Food:
+    Digestion:
       # Delicious!
       effects:
       - !type:SatiateHunger
@@ -81,7 +102,7 @@
           type: [Slime]
           inverted: true
       - !type:ModifyBloodLevel
-        amount: 0.5 # drawing 15u removes 5% blood level from a slimeperson, this will add 5% when injecting 15u
+        amount: 0.5 # drawing 15u removes 5% blood level from a Slime, this will add 5% when injecting 15u
         conditions:
         - !type:MetabolizerTypeCondition
           type: [Slime]
@@ -103,7 +124,7 @@
   tileReactions:
     - !type:SpillTileReaction
   metabolisms:
-    Food:
+    Digestion:
       # Sweet!
       effects:
       - !type:SatiateHunger
@@ -146,12 +167,12 @@
   flavor: bitter
   color: "#2b0700"
   metabolisms:
-    Drink:
+    Digestion:
       # Disgusting!
       effects:
       - !type:SatiateThirst
         factor: -0.5
-    Poison:
+    Bloodstream:
       effects:
       - !type:HealthChange
         damage:
@@ -170,7 +191,7 @@
   color: "#f4692e"
   recognizable: true
   metabolisms:
-    Drink:
+    Bloodstream:
       effects:
       - !type:SatiateThirst
         factor: 1.5
@@ -222,13 +243,12 @@
     requiredSlipSpeed: 4.0 #It's not as slippery as water
   friction: 0.4
   metabolisms:
-    Drink:
+    Digestion:
+      metabolites:
+        Nutriment: 0.1
       effects:
       - !type:SatiateThirst
         factor: 0.5
-      - !type:AdjustReagent
-        reagent: Nutriment
-        amount: 0.1
   footstepSound:
     collection: FootstepBlood
     params:
@@ -243,12 +263,10 @@
   flavor: mindful
   color: "#C584B8"
   metabolisms:
-    Drink:
+    Digestion:
       effects:
       - !type:SatiateHunger
         factor: 1.5
-    Poison:
-      effects:
       - !type:HealthChange
         damage:
           types:

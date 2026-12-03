@@ -46,6 +46,7 @@
     soundHit:
       collection: MeatLaserImpact
 
+
 - type: entity
   abstract: true
   parent: BaseBullet
@@ -180,7 +181,7 @@
       path: /Audio/_DV/Weapons/shatter.ogg
     damage:
       types:
-        Shadow: 20
+        Soul: 20
   - type: TimedDespawn
     lifetime: 0.4 # really short, shouldn't travel far at all
 

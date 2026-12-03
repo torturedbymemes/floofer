@@ -101,7 +101,7 @@
 
 - type: entity
   id: PaperMailNFVagueThreat8
-  categories: [ HideSpawnMenu ] 
+  categories: [ HideSpawnMenu ]
   suffix: "vague mail threat 8, formatted"
   parent: Paper
   components:
@@ -267,7 +267,7 @@
 
 - type: entity
   id: PaperMailNTSoapAd2
-  categories: [ HideSpawnMenu ] 
+  categories: [ HideSpawnMenu ]
   suffix: "soap ad 2" # DeltaV - Edited to not be addressed to Frontier Citizens, localized
   parent: Paper
   components:
@@ -312,7 +312,7 @@
 - type: entity
   id: PaperMailNFPaperPusherAd
   categories: [ HideSpawnMenu ]
-  suffix: "paper pusher" 
+  suffix: "paper pusher"
   parent: Paper
   components:
   - type: Paper
@@ -336,7 +336,7 @@
   components:
   - type: Paper
     content: |2
-      
+
       [head=1]HÖGANÄS[/head]
 
       [italic](There is a black and white picture of a pet bed on the first page.)[/italic]
@@ -421,34 +421,35 @@
       [bold]Perceived severity of incident:[/bold]
       [bold]Suggested improvements:[/bold]
 
-- type: entity
-  id: PaperMailNFBuildABuddy
-  categories: [ HideSpawnMenu ]
-  name: Build-a-Buddy adoption letter
-  suffix: "build-a-buddy" # DeltaV- Body text changed, because Goblins Aren't Real
-  parent: Paper
-  components:
-  - type: Paper
-    stampState: paper_stamp-generic
-    stampedBy:
-    - stampedColor: '#FF6699FF'
-      stampedName: Chief Friendship Officer
-    - stampedColor: '#333333FF'
-      stampedName: Cuts-With-Scalpel
-#      stampType: Signature  # DeltaV - Not compatible with our signatures code stuff apparently. 
-    content: |2
-
-      [head=1]Note of Adoption[/head]
-
-      You're now the proud owner of your very own Build-a-Buddy!
-
-      We hope that your new friend can serve as a shoulder to lean on in the depths of space, and hopefully you won't be quite as lonely out there. Personally, I find putting them together to be rather therapeutic.
-
-      [bold]Collect the whole set![/bold]
-      [bold][bullet/][/bold] Henry the Human
-      [bold][bullet/][/bold] Randy the Reptilian
-      [bold][bullet/][/bold] Steven the Slime
-      [bold][bullet/][/bold] Valerie the Vulpkanin
+# Delta V - Commented out for Nubody for now
+#- type: entity
+#  id: PaperMailNFBuildABuddy
+#  categories: [ HideSpawnMenu ]
+#  name: Build-a-Buddy adoption letter
+#  suffix: "build-a-buddy" # DeltaV- Body text changed, because Goblins Aren't Real
+#  parent: Paper
+#  components:
+#  - type: Paper
+#    stampState: paper_stamp-generic
+#    stampedBy:
+#    - stampedColor: '#FF6699FF'
+#      stampedName: Chief Friendship Officer
+#    - stampedColor: '#333333FF'
+#      stampedName: Cuts-With-Scalpel
+##      stampType: Signature  # DeltaV - Not compatible with our signatures code stuff apparently.
+#    content: |2
+#
+#      [head=1]Note of Adoption[/head]
+#
+#      You're now the proud owner of your very own Build-a-Buddy!
+#
+#      We hope that your new friend can serve as a shoulder to lean on in the depths of space, and hopefully you won't be quite as lonely out there. Personally, I find putting them together to be rather therapeutic.
+#
+#      [bold]Collect the whole set![/bold]
+#      [bold][bullet/][/bold] Henry the Human
+#      [bold][bullet/][/bold] Randy the Reptilian
+#      [bold][bullet/][/bold] Steven the Slime
+#      [bold][bullet/][/bold] Valerie the Vulpkanin
 
 - type: entity
   id: PaperMailNFSpaceLaw
@@ -481,3 +482,56 @@
 
 
                               [head=3][italic]Internal Bureau of Propaganda[/italic][/head]
+
+# Euphoria additions
+
+- type: entity
+  id: PaperMailRecipeCardHotdogHalv
+  categories: [ HideSpawnMenu ]
+  suffix: "hotdog halv"
+  name: secret wiener friends recipe
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+
+      [head=1]The Secret Wiener Friends[/head]
+
+      Greetings valued friend, enjoy your regular wiener delivery!
+      Challenge yourself with today's secret hot dog!
+      The recipes that DonkCo. DON'T want you to know about!
+
+      [head=2]The Halv Special[/head]
+
+      1 - Cooked Sausage
+      1 - Cooked Shrimp
+      1 - Potato
+
+      Served in a hotdog bun.
+
+      [italic]Be sure to share your wieners with your friends too![/italic]
+
+- type: entity
+  id: PaperMailRecipeCardHotdogPuka
+  categories: [ HideSpawnMenu ]
+  suffix: "hotdog puka"
+  name: secret wiener friends recipe
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+
+      [head=1]The Secret Wiener Friends[/head]
+
+      Greetings valued friend, enjoy your regular wiener delivery!
+      Challenge yourself with today's secret hot dog!
+      The recipes that DonkCo. DON'T want you to know about!
+
+      [head=2]The Puka Dog[/head]
+
+      1 - Cooked Sausage
+      2 - Pineapple Slices
+
+      Served in a hotdog bun.
+
+      [italic]Be sure to share your wieners with your friends too![/italic]

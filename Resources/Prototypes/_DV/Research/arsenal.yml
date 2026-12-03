@@ -12,6 +12,11 @@
   recipeUnlocks:
   - WeaponProtoKineticAccelerator
   - ShuttleGunKineticCircuitboard
+  # Floofstation additions start
+  - WeaponProtoKineticPistol
+  - WeaponProtoKineticRepeater
+  - WeaponProtoKineticShotgun
+  # Floofstation additions end
   # These are roundstart but not replenishable for salvage
 
 # Tier 2
@@ -126,6 +131,7 @@
   recipeUnlocks:
   - WeaponEnergyGunPistol
   - WeaponRifleLaser
+  - MagazineLaser
 
 - type: technology
   id: IncendiaryLaserWeapons
@@ -153,16 +159,3 @@
   - TelescopicShield
   - BorgModuleSecurityEscalate
   - BorgModuleSecurityBastion
-
-- type: technology
-  id: OffensivePsionicProsthetics
-  name: research-technology-offensive-psionic-prosthetics
-  icon:
-    sprite: _DV/Interface/Actions/actions_psionics.rsi
-    state: pyrokinesis
-  discipline: Arsenal
-  tier: 2
-  cost: 12500
-  recipeUnlocks:
-  - PyroLeftArm
-  - ZapLeftArm

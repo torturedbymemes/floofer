@@ -149,6 +149,8 @@
 #  recipeUnlocks:
 #  - WeaponXrayCannon
 
+# Begin DeltaV removal - Made PKA upgrades unobtainable after buff to PKA
+# Floofstation - we plan to have these back
 - type: technology
   id: KineticModifications
   name: research-technology-kinetic-modifications
@@ -161,7 +163,7 @@
   recipeUnlocks:
   - PKAUpgradeDamage
   - PKAUpgradeRange
-  #- PKAUpgradeFireRate # DeltaV - removal of fire rate upgrade for better feel
+  - PKAUpgradeFireRate
 
 - type: technology
   id: BasicShuttleArmament

@@ -216,6 +216,8 @@
       weight: 0.03
     - id: ClothingEyesEyepatch
       weight: 0.03
+    - id: ClothingEyesEyepatchWhite #Euphoria
+      weight: 0.03
     - id: ClothingMaskBreath
       weight: 0.03
     - id: ClothingOuterCoatLab
@@ -288,7 +290,7 @@
       weight: 0.0008
     - id: ClothingOuterDogi
       weight: 0.00001
-    - id: HeadHuman
+    - id: OrganHumanHead
       weight: 0.00001
     - id: OrganHumanKidneys
       weight: 0.00001

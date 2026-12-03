@@ -27,9 +27,19 @@
   - WeaponProtoKineticAccelerator
   - PKAUpgradeDamage
   - PKAUpgradeRange
+  # Floofstation additions start
+  - WeaponProtoKineticPistol
+  - WeaponProtoKineticRepeater
+  - WeaponProtoKineticShotgun
+  # Floofstation additions end
 
 - type: latheRecipePack
   id: SalvageHardsuits
   recipes:
   - ClothingOuterHardsuitSpatio
   - ClothingOuterHardsuitSalvage
+
+- type: latheRecipePack
+  id: LightingEquipment
+  recipes:
+  - NFWeaponHoloflareGun

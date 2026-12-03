@@ -1,0 +1,23 @@
+﻿- type: Tag
+  id: Hotdog
+
+- type: Tag
+  id: DoughSlice
+
+- type: Tag
+  id: Fries
+
+- type: Tag
+  id: Sushi
+
+- type: Tag
+  id: Rod
+
+- type: Tag
+  id: Sausage
+
+- type: Tag
+  id: Shrimp # MetamorphRecipe: FoodBurgerShrimp
+
+- type: Tag
+  id: ScotchEgg # CargoBounty: BountyScotchEgg

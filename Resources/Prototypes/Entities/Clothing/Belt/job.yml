@@ -30,6 +30,7 @@
       - WeldingMask
       - RemoteSignaller
       - UtilityKnife
+      - ScienceTool # Euphoria - allows for Science Tools, like Anomaly Scanners, to be stored inside.
       components:
       - StationMap
       - SprayPainter
@@ -43,6 +44,7 @@
       - TrayScanner
       - GasAnalyzer
       - HandLabeler
+      - LightReplacer # DeltaV
   - type: ItemMapper
     sprite: &BeltOverlay Clothing/Belt/belt_overlay.rsi
     mapLayers:
@@ -137,6 +139,8 @@
       - Plunger
       - GoldenPlunger
       - WireBrush
+      - Screwdriver # Euphoria - Janitor can restock vending machines, this would help
+      - Crowbar # Euphoria - Pry up the floor tiles for those REALLY tough stains
       components:
       - LightReplacer
       - SmokeOnTrigger
@@ -155,6 +159,14 @@
         whitelist:
           tags:
           - Wrench
+      crowbar: # Euphoria - Crowbar in the belt can be seen on its sprite
+        whitelist:
+          tags:
+          - Crowbar
+      screwdriver_nuke: # Euphoria - We LOVE this system and whoever made it, that's very cool.
+        whitelist:
+          tags:
+          - Screwdriver
   - type: Appearance
 
 - type: entity
@@ -185,13 +197,12 @@
       - SurgeryTool
       - Dropper
       - Vial # DeltaV
-      - MedicalMisc # Euphoria
+      - PurifyingSalts # DeltaV
       components:
       - Injector
       - Pill
       - HandLabeler
       - Defibrillator # DeltaV - Add PortaFib to EMT belt
-      - SurgeryTool # Shitmed
   - type: ItemMapper
     sprite: *BeltOverlay
     mapLayers:
@@ -276,6 +287,7 @@
       - Syringe
       - CigPack
       - Dropper
+      - PlantAnalyzer # Euphoria - let MEEEE INNNNNNNNNNNN
       components:
       - Seed
       - Smokable
@@ -419,7 +431,7 @@
       - Whistle
       - BalloonPopper
   - type: ItemMapper # DeltaV - Custom sprite and item mapper
-    sprite: _DV/Clothing/Belt/belt_overlay.rsi 
+    sprite: _DV/Clothing/Belt/belt_overlay.rsi
     mapLayers:
       baton:
         whitelist:
@@ -438,12 +450,19 @@
       storagebase: !type:Container
         ents: []
       holster: !type:ContainerSlot {}
-  - type: ItemSlots # DeltaV - add sidearm slot
+      radio: !type:ContainerSlot {}
+  - type: ItemSlots # DeltaV - add sidearm and radio slot
     slots:
       holster:
         name: clothing-belt-sidearm
         whitelist:
           tags:
           - Sidearm
+        insertOnInteract: false
+      radio:
+        name: clothing-belt-radio
+        whitelist:
+          tags:
+          - Radio
         insertOnInteract: false
   - type: Appearance

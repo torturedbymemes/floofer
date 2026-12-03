@@ -1,3 +1,16 @@
+- type: entity
+  id: StationTheHive
+  parent: StandardNanotrasenStation
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: GridSpawn
+    groups:
+      mining: !type:GridSpawnGroup # Floofstation - salvage gets the pathfinder as their shuttle
+        paths:
+        - /Maps/Floof/Shuttles/Salvage/pathfinder.yml # Floofstation - change this to change salv shuttle
+        nameGrid: true
+        name: Pathfinder
+
 - type: gameMap
   id: TheHive
   mapName: 'The Hive'
@@ -6,7 +19,7 @@
   maxPlayers: 65
   stations:
     TheHive:
-      stationProto: StandardNanotrasenStation
+      stationProto: StationTheHive
       components:
         - type: StationNameSetup
           mapNameTemplate: 'The Hive'
@@ -43,7 +56,7 @@
             HeadOfSecurity: [ 1, 1 ]
             Prisoner: [ 2, 3 ]
             PrisonGuard: [ 1, 1 ]
-            SecurityOfficer: [ 4, 6 ]
+            SecurityOfficer: [ 2, 3 ] #Euphoria: Was 4,6
             SecurityCadet: [ 1, 2 ]
             Warden: [ 1, 1 ]
             SeniorOfficer: [ 1, 1 ]
@@ -83,4 +96,3 @@
           # Silicon
             StationAi: [ 1, 1 ]
             Borg: [ 1, 2 ]
-            MedicalBorg: [ 1, 2 ]

@@ -48,12 +48,17 @@
   id: FillClosetChef
   table: !type:AllSelector
     children:
+    - id: BoxFolderHotdogRecipes #Euphoria, homdog update
     - id: VariantCubeBox
     - id: SprayBottleWater
     - id: FoodBoxCloth
     - id: ReagentContainerSugar
     - id: FoodCondimentBottleEnzyme
     - id: DrinkSoyMilkCarton
+    # Euphoria - additions start
+    - id: KitchenElectricRangeFlatPack
+    - id: KitchenAssemblerFlatPack
+    # Euphoria - additions end
     - !type:AllSelector
       rolls: 3
       children:

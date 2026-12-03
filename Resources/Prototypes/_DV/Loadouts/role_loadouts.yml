@@ -5,6 +5,7 @@
   groups:
   - GroupTankHarness
   - CourierHead
+  - Glasses
   - CourierNeck
   - CourierJumpsuit
   - CourierOuterClothing
@@ -12,7 +13,6 @@
   - CourierPDA
   - CourierBackpack
   - CourierShoes
-  - Glasses
   - Survival
   - GroupSpeciesBreathTool
   - FloofUndergarmentTopCourier # Floof
@@ -25,12 +25,12 @@
   groups:
   - GroupTankHarness
   - CargoAssistantHead
+  - Glasses
   - CargoTechnicianNeck # Euphoria
   - CargoAssistantJumpsuit
   - CargoAssistantBackpack
   - CargoAssistantOuterClothing
   - CargoAssistantShoes
-  - Glasses
   - Survival
   - GroupSpeciesBreathTool
 
@@ -40,21 +40,24 @@
   parent: JobBaseLoadout # Floofstation
   groups:
   - BrigMedicHead
+  - CorpsmanEyewear
   - BrigMedicNeck
+  - PassengerFace # Euphoria - give mask options
+  - FloofSecurityMasks # Euphoria - choose sec masks
   - BrigMedicJumpsuit
   - BrigMedicBack
   - FloofCorpsmanGloves # Floofstation give corpsman gloves
   - BrigMedicOuterClothing
   - FloofSecurityCorpsmanPdas # Floofstation pdas
   - FloofCorpsmanShoes # Floofstation give corpsman shoes
-  - CorpsmanEyewear
   - SurvivalSecurity
   - GroupSpeciesBreathToolCorpsman
-  - SecurityFirearm
-  - SecurityFirearmAmmo
+  - SecurityAllFirearm # Euphoria - Was SecurityFirearm
+  - SecurityAllAmmo # Euphoria - Was SecurityFirearmAmmo
   - FloofUndergarmentTopCorpsman # Floof
   - FloofUndergarmentBottomCorpsman # Floof
   - FloofSocksCorpsman # Floof
+  - SecurityUtility # Euphoria
 
 # Medical
 - type: roleLoadout
@@ -63,6 +66,7 @@
   groups:
   - GroupTankHarness
   - SurgeonHead
+  - MedicalEyewear
   - MedicalDoctorNeck
   - SurgeonMask
   - SurgeonScrubs
@@ -71,7 +75,6 @@
   - MedicalDoctorOuterClothing
   - MedicalShoes
   - SurgeonPDA
-  - MedicalEyewear
   - SurvivalMedical
   - MedicalDoctorJobTrinkets # Euphoria
   - GroupSpeciesBreathToolMedical
@@ -86,8 +89,9 @@
   groups:
   - GroupTankHarness
   - ChiefJusticeHead
-  - ChiefJusticeJumpsuit
+  - Glasses
   - ChiefJusticeNeck
+  - ChiefJusticeJumpsuit
   - ChiefJusticeOuterClothing
   - FloofCJPDAs # Floofstation
   - JusticePaperworkBelt # Floofstation
@@ -97,18 +101,18 @@
   - FloofUndergarmentTopPassenger # Floof
   - FloofUndergarmentBottomPassenger # Floof
   - FloofSocksPassenger # Floof
-  - Glasses
   - Survival
   - GroupSpeciesBreathTool
 
 - type: roleLoadout
-  id: JobClerk
+  id: JobClerk # TODO: Remove for Justice Rework
   parent: JobBaseLoadout # Floofstation
   groups:
   - GroupTankHarness
   - AssistantHead # Euphoria
-  - ClerkJumpsuit
+  - Glasses
   - ClerkNeck
+  - ClerkJumpsuit
   - ClerkOuterClothing
   - FloofServiceClerkPDAs # Floofstation pda
   - JusticePaperworkBelt # Floofstation
@@ -118,7 +122,6 @@
   - FloofUndergarmentTopPassenger # Floof
   - FloofUndergarmentBottomPassenger # Floof
   - FloofSocksPassenger # Floof
-  - Glasses
   - Survival
   - GroupSpeciesBreathTool
 
@@ -128,8 +131,9 @@
   groups:
   - GroupTankHarness
   - AssistantHead # Euphoria
-  - ProsecutorJumpsuit
+  - Glasses
   - ProsecutorNeck
+  - ProsecutorJumpsuit
   - ProsecutorOuterClothing
   - PassengerShoes # Floofstation
   - FloofServiceProsecutorPDAs # Floofstation pdas
@@ -139,8 +143,20 @@
   - FloofUndergarmentTopPassenger # Floof
   - FloofUndergarmentBottomPassenger # Floof
   - FloofSocksPassenger # Floof
+  - Survival
+  - GroupSpeciesBreathTool
+
+- type: roleLoadout
+  id: JobAttorney
+  groups:
+  - GroupTankHarness
+  - LawyerNeck
+  - LawyerJumpsuit
+  - CommonBackpack
   - Glasses
   - Survival
+  - Trinkets
+  - LawyerJobTrinkets
   - GroupSpeciesBreathTool
 
 # Epistemics
@@ -150,6 +166,7 @@
   groups:
   - GroupTankHarness
   - RoboticistHead
+  - RoboticistGlasses
   - ScientistNeck
   - RoboticistJumpsuit
   - ScientistBackpack
@@ -157,7 +174,6 @@
   - RoboticistGloves
   - RoboticistShoes
   - RoboticistPDA
-  - RoboticistGlasses
   - FloofUndergarmentTopScientist # Floof
   - FloofUndergarmentBottomScientist # Floof
   - FloofSocksScientist # Floof
@@ -171,9 +187,10 @@
   groups:
   - GroupTankHarness
   - AssistantHead # Euphoria
-  - PassengerNeck # Euphoria
-  - CommonBackpack
   - Glasses
+  - PassengerNeck # Euphoria
+  - EuphoriaZookepperJumpsuits # Euphoria - give them the suities
+  - CommonBackpack
   - Survival
   - Trinkets
   - ZookeeperJobTrinkets
@@ -195,13 +212,14 @@
   groups:
   - GroupTankHarness
   - AssistantHead # Floofstation
+  - Glasses
   - PassengerNeck # Floofstation
   - PassengerFace # Floofstation
   - BoxerJumpsuit
   - BoxerGloves
+  - BoxerMask
   - CommonBackpack
   - FloofBoxerPDAs # Floofstation - pda customization
-  - Glasses
   - Survival
   - Trinkets
   - BoxerJobTrinkets

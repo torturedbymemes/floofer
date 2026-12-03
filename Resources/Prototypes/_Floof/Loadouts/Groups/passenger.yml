@@ -96,6 +96,7 @@
   - ClothingUniformJumpskirtTacticalMaid
   - ClothingUniformJumpsuitCatsuit
   - ClothingUniformJumpsuitCatsuitShiny
+  - ClothingUniformJumpsuitCatsuitBlank # Euphoria
   - ClothingUniformLoinClothWhite
   - ClothingUniformLoinClothBlack
   - ClothingCostumeBunnySuit
@@ -253,10 +254,12 @@
   - ClothingEyesBlindfold
   - ClothingEyesBlindfoldFake
   - ClothingEyesEyepatch
+  - ClothingEyesEyepatchWhite # Euphoria
   - ClothingEyesGlassesGar
   - ClothingEyesGlassesGarGiga
   - ClothingEyesGlassesGarOrange
   - GlassesJamjar
+  - TajaranVeil
 
 # pet collar pads
 - type: loadoutGroup
@@ -315,6 +318,12 @@
   - ClothingUnderTopMiscPasties
   - ClothingUnderTopMiscShibari
   - ClothingCowprintBikini
+  - ClothingUnderTopBustySleeveless
+  - ClothingUnderTopBustyLongsleeve
+  - ClothingUnderTopBustyWindowedTop
+  - ClothingUnderTopBustyBra
+  - ClothingUnderTopBustySportsBra
+  - ClothingUnderTopBustyHalterneck
 
 
 
@@ -344,6 +353,7 @@
   - ClothingUnderUnderwearThongLacy
   - ClothingUnderUnderwearThongLacyAlt
   - ClothingUnderUnderwearThongPlain
+  - ClothingUnderUnderwearJockstrap
 
 - type: loadoutGroup
   id: FloofSocksPassenger

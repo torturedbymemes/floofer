@@ -288,6 +288,12 @@
     jumpsuit: ClothingUniformJumpsuitCatsuitShiny
   groupBy: "lewdsuit"
 
+- type: loadout # Euphoria
+  id: ClothingUniformJumpsuitCatsuitBlank
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitCatsuitBlank
+  groupBy: "lewdsuit"
+
 - type: loadout
   id: ClothingUniformLoinClothWhite
   equipment:
@@ -765,6 +771,13 @@
   id: LoadoutNapsack
   equipment:
     back: ClothingBackpackNapsack
+  groupBy: "napsack"
+
+- type: loadout
+  id: LoadoutNapsackDuffel
+  equipment:
+    back: ClothingBackpackNapsackDuffel
+  groupBy: "napsack"
 
 # outer clothing (jackets)
 - type: loadout
@@ -1135,6 +1148,11 @@
     head: ClothingHeadHatCorpsoft
 
 - type: loadout
+  id: HeadHelmetHorse
+  equipment:
+    head: ClothingHeadHelmetHorse
+
+- type: loadout
   id: ClothingHeadHatHijabColorable
   equipment:
     head: ClothingHeadHatHijabColorable
@@ -1454,6 +1472,13 @@
   groupBy: "instrument"
 
 - type: loadout
+  id: Rickenbacker4003Instrument
+  storage:
+    back:
+    - Rickenbacker4003Instrument
+  groupBy: "instrument"
+
+- type: loadout
   id: CheapLighter
   storage:
     back:
@@ -1510,10 +1535,10 @@
   groupBy: "smokeables"
 
 - type: loadout
-  id: CigPackSyndicate
+  id: CigPackSyndicateFake
   storage:
     back:
-    - CigPackSyndicate
+    - CigPackSyndicateFake
   groupBy: "smokeables"
 
 - type: loadout
@@ -1521,6 +1546,20 @@
   storage:
     back:
     - CigPackMixed
+  groupBy: "smokeables"
+
+- type: loadout
+  id: CigarBluespace
+  storage:
+    back:
+    - CigarBluespace
+  groupBy: "smokeables"
+
+- type: loadout
+  id: DelightsPackMixed
+  storage:
+    back:
+    - DelightsPackMixed
   groupBy: "smokeables"
 
 - type: loadout
@@ -1551,10 +1590,10 @@
   groupBy: "air tanks"
 
 - type: loadout
-  id: MedkitFilled
+  id: Gauze
   storage:
     back:
-    - MedkitFilled
+    - Gauze
 
 - type: loadout
   id: LunchboxGenericFilledRandom
@@ -1778,6 +1817,34 @@
     - WhipTeal
   groupBy: "lewd"
 
+- type: loadout
+  id: CondomPackTeal
+  storage:
+    back:
+    - CondomPackTeal
+  groupBy: "condom"
+
+- type: loadout
+  id: CondomPackPink
+  storage:
+    back:
+    - CondomPackPink
+  groupBy: "condom"
+
+- type: loadout
+  id: FuzzyHandcuffs
+  storage:
+    back:
+    - FuzzyHandcuffs
+  groupBy: "cuffs"
+
+- type: loadout
+  id: PlayHandcuffs
+  storage:
+    back:
+    - PlayHandcuffs
+  groupBy: "cuffs"
+
 # eyes/glasses
 - type: loadout
   id: ClothingEyesBlindfold
@@ -1793,6 +1860,13 @@
   id: ClothingEyesEyepatch
   equipment:
     eyes: ClothingEyesEyepatch
+  groupBy: "eyepatches" # Euphoria
+
+- type: loadout # Euphoria
+  id: ClothingEyesEyepatchWhite
+  equipment:
+    eyes: ClothingEyesEyepatchWhite
+  groupBy: "eyepatches"
 
 - type: loadout
   id: ClothingEyesGlassesGar
@@ -2080,6 +2154,42 @@
     undergarmentTop: ClothingUnderTopMiscPasties
   groupBy: "top-misc"
 
+- type: loadout
+  id: ClothingUnderTopBustySleeveless
+  equipment:
+    undergarmentTop: ClothingUnderTopBustySleeveless
+  groupBy: "busty"
+
+- type: loadout
+  id: ClothingUnderTopBustyLongsleeve
+  equipment:
+    undergarmentTop: ClothingUnderTopBustyLongsleeve
+  groupBy: "busty"
+
+- type: loadout
+  id: ClothingUnderTopBustyWindowedTop
+  equipment:
+    undergarmentTop: ClothingUnderTopBustyWindowedTop
+  groupBy: "busty"
+
+- type: loadout
+  id: ClothingUnderTopBustyBra
+  equipment:
+    undergarmentTop: ClothingUnderTopBustyBra
+  groupBy: "busty"
+
+- type: loadout
+  id: ClothingUnderTopBustySportsBra
+  equipment:
+    undergarmentTop: ClothingUnderTopBustySportsBra
+  groupBy: "busty"
+
+- type: loadout
+  id: ClothingUnderTopBustyHalterneck
+  equipment:
+    undergarmentTop: ClothingUnderTopBustyHalterneck
+  groupBy: "busty"
+
 # bottom undergarment
 # thongs
 - type: loadout
@@ -2201,6 +2311,12 @@
   equipment:
     undergarmentBottom: ClothingUnderUnderwearBoxersHeart
   groupBy: "boxers"
+
+- type: loadout
+  id: ClothingUnderUnderwearJockstrap
+  equipment:
+    undergarmentBottom: ClothingUnderUnderwearJockstrap
+  groupBy: "jockstraps"
 
 # socks
 - type: loadout

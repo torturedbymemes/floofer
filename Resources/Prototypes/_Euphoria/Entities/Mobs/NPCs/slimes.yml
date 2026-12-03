@@ -91,13 +91,10 @@
         messages: [ "slime-hurt-by-water-popup" ]
         probability: 0.25
   - type: Body
-    prototype: Slimes
-    requiredLegs: 1
-  - type: SurgeryTarget # Shitmed
-  - type: UserInterface # Shitmed
-    interfaces:
-      enum.SurgeryUIKey.Key:
-        type: SurgeryBui
+  - type: InitialBody
+    organs:
+      Brain: OrganSlimePersonCore
+      Lungs: OrganSlimePersonLungs
   - type: MeleeWeapon
     altDisarm: false
     soundHit:

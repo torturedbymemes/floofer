@@ -154,6 +154,7 @@
     - id: ClothingMaskGasDrone
     - id: ClothingUniformJumpsuitCatsuit
     - id: ClothingUniformJumpsuitCatsuitShiny
+    - id: ClothingUniformJumpsuitCatsuitBlank # Euphoria
     - id: ClothingOuterShackles
     # Putting some things in a group selector so they don't hog the table and roll too often
     # Collars
@@ -297,3 +298,10 @@
       children:
       - id: ClothingNeckShockCollarCivilian
       - id: RemoteSignaller
+
+- type: entityTable
+  id: LewdCondoms
+  table: !type:GroupSelector
+    children:
+    - id: CondomPackTeal
+    - id: CondomPackPink

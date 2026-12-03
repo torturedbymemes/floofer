@@ -3,7 +3,6 @@
 - type: marking
   id: EarsShadowkin
   bodyPart: HeadTop
-  markingCategory: HeadTop
   forcedColoring: true
   sprites:
     - sprite: _Floof/Mobs/Customization/Shadowkin/ears.rsi
@@ -12,7 +11,6 @@
 - type: marking
   id: EarsShadowkinStriped
   bodyPart: HeadTop
-  markingCategory: HeadTop
   coloring:
     default:
       type:
@@ -33,44 +31,64 @@
 - type: marking
   id: TailShadowkin
   bodyPart: Tail
-  markingCategory: Tail
   forcedColoring: true
+  layering:
+    shadowkin: TailOversuit
+    shadowkin-BACK: TailOverlay
   sprites:
     - sprite: _Floof/Mobs/Customization/Shadowkin/tails64x32.rsi
       state: shadowkin
+    - sprite: _Floof/Mobs/Customization/Shadowkin/tails64x32.rsi
+      state: shadowkin-BACK
 
 - type: marking
   id: TailShadowkinBig
   bodyPart: Tail
-  markingCategory: Tail
   forcedColoring: true
+  layering:
+    shadowkin_big: TailOversuit
+    shadowkin_big-BACK: TailOverlay
   sprites:
     - sprite: _Floof/Mobs/Customization/Shadowkin/tails64x32.rsi
       state: shadowkin_big
+    - sprite: _Floof/Mobs/Customization/Shadowkin/tails64x32.rsi
+      state: shadowkin_big-BACK
 
 - type: marking
   id: TailShadowkinBigFluff
   bodyPart: Tail
-  markingCategory: Tail
   forcedColoring: true
+  layering:
+    shadowkin_big_fluff: TailOversuit
+    shadowkin_big_fluff-BACK: TailOverlay
   sprites:
     - sprite: _Floof/Mobs/Customization/Shadowkin/tails64x32.rsi
       state: shadowkin_big_fluff
+    - sprite: _Floof/Mobs/Customization/Shadowkin/tails64x32.rsi
+      state: shadowkin_big_fluff-BACK
 
 - type: marking
   id: TailShadowkinShorter
   bodyPart: Tail
-  markingCategory: Tail
   forcedColoring: true
+  layering:
+    shadowkin_shorter: TailOversuit
+    shadowkin_shorter-BACK: TailOverlay
   sprites:
     - sprite: _Floof/Mobs/Customization/Shadowkin/tails32x32.rsi
       state: shadowkin_shorter
+    - sprite: _Floof/Mobs/Customization/Shadowkin/tails32x32.rsi
+      state: shadowkin_shorter-BACK
 
 - type: marking
   id: TailShadowkinMedium
   bodyPart: Tail
-  markingCategory: Tail
   forcedColoring: true
+  layering:
+    shadowkin_medium: TailOversuit
+    shadowkin_medium-BACK: TailOverlay
   sprites:
     - sprite: _Floof/Mobs/Customization/Shadowkin/tails32x32.rsi
       state: shadowkin_medium
+    - sprite: _Floof/Mobs/Customization/Shadowkin/tails32x32.rsi
+      state: shadowkin_medium-BACK
